@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_lots" android:icon="@drawable/ic_list" android:title="Лоты" />
+    <item android:id="@+id/nav_my" android:icon="@drawable/ic_person" android:title="Мои" />
+    <item android:id="@+id/nav_won" android:icon="@drawable/ic_star" android:title="Выигрыши" />
+    <item android:id="@+id/nav_cart" android:icon="@drawable/ic_cart" android:title="Корзина" />
+</menu>

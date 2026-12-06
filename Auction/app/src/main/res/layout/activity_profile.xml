@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="24dp">
+
+    <TextView android:id="@+id/tvLogin" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Гость" android:textSize="26sp" android:textStyle="bold" android:textColor="@color/text" />
+    <TextView android:id="@+id/tvRole" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="4dp" android:textColor="@color/muted" android:text="Роль" />
+
+    <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/swTheme"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="24dp" android:text="Тёмная тема" />
+    <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/swNotify"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:text="Уведомления" />
+
+    <Button android:id="@+id/btnExport" style="@style/Widget.Material3.Button.OutlinedButton"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="24dp" android:text="Экспорт лотов в CSV" />
+    <Button android:id="@+id/btnExit" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:backgroundTint="@color/danger" android:text="Выйти" />
+</LinearLayout>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+
+        <ImageView android:id="@+id/ivPhoto" android:layout_width="match_parent" android:layout_height="200dp"
+            android:background="@color/photo" android:src="@drawable/ic_image"
+            android:scaleType="centerCrop" android:contentDescription="Фото" />
+
+        <TextView android:id="@+id/tvTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:textSize="22sp" android:textStyle="bold"
+            android:textColor="@color/text" android:text="Название" />
+        <TextView android:id="@+id/tvInfo" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="6dp" android:textColor="@color/muted" android:text="Инфо" />
+        <TextView android:id="@+id/tvPrice" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="10dp" android:textSize="24sp" android:textStyle="bold"
+            android:textColor="@color/accent" android:text="0 ₽" />
+        <TextView android:id="@+id/tvUsd" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textColor="@color/muted" android:visibility="gone" android:text="≈ $" />
+        <TextView android:id="@+id/tvDesc" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="10dp" android:textColor="@color/text" android:text="Описание" />
+
+        <TextView android:id="@+id/tvGuest" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:padding="8dp" android:textColor="@color/accent"
+            android:visibility="gone" android:text="Гость: только просмотр. Нажмите, чтобы войти" />
+
+        <com.google.android.material.textfield.TextInputLayout android:id="@+id/boxBid"
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:hint="Ваша ставка, ₽">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/etBid"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="numberDecimal" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <Button android:id="@+id/btnBid" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:text="Сделать ставку" />
+        <Button android:id="@+id/btnFinish" style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:text="Завершить аукцион" />
+        <Button android:id="@+id/btnCart" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:text="В корзину" />
+        <Button android:id="@+id/btnEdit" style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:text="Редактировать лот" />
+        <Button android:id="@+id/btnDelete" style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="@color/danger" android:text="Удалить лот (админ)" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:text="История ставок" android:textSize="16sp"
+            android:textStyle="bold" android:textColor="@color/text" />
+        <LinearLayout android:id="@+id/bids" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:layout_marginTop="4dp" />
+    </LinearLayout>
+</ScrollView>
